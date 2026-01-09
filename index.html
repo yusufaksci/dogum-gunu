@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>İyi ki Doğdun 🎉</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Başlatma ekranı -->
+  <div id="startOverlay" class="overlay">
+    <div class="overlayCard">
+      <h2>Doğum günün kutlu olsun reisim 🎆</h2>
+      <button id="startBtn" class="btnStart">Başlat ▶</button>
+    </div>
+  </div>
+
+  <main class="wrap">
+    <header class="top">
+      <h1>🎂 İyi ki Doğdun!</h1>
+      <p class="sub">Abdulkadir Gürsül Kraldır .</p>
+    </header>
+
+    <section class="stage">
+      <div class="frame">
+        <img id="slide" src="photos/01.jpeg" alt="Slayt görseli">
+        <div class="shine"></div>
+      </div>
+
+      <!-- Player -->
+      <div class="player">
+        <div class="playerTop">
+          <div class="trackTitle">🎵 REİS</div>
+          <div class="time">
+            <span id="cur">0:00</span>
+            <span class="sep">/</span>
+            <span id="dur">0:00</span>
+          </div>
+        </div>
+
+        <div class="bar">
+          <div id="barFill" class="barFill"></div>
+          <div id="barDot" class="barDot"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bitiş mesajı -->
+    <section id="endCard" class="endCard" hidden>
+      <h2>🎉</h2>
+      <p class="endText">
+        Gardaşım doğum günün kutlu olsun. Nice yıllara!
+        Site biraz gecikmeli oldu ama yapacak bir şey yok 😂
+      </p>
+    </section>
+
+    <audio id="music" src="music/song1.mp3" preload="metadata"></audio>
+  </main>
+
+  <!-- Fireworks canvas -->
+  <canvas id="fx"></canvas>
+
+  <script src="script.js"></script>
+</body>
+</html>
